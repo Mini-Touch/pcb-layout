@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB Layout"
+  short_description: "Place and route KiCad boards from component intent"
+  default_prompt: "Use $pcb-layout to turn the approved schematic and mechanical constraints into a checked KiCad layout."
