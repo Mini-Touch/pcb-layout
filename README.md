@@ -23,4 +23,4 @@ git clone https://github.com/Mini-Touch/pcb-layout.git ~/.codex/skills/pcb-layou
 
 - `SKILL.md` — agent instructions
 - `references/` — placement checker, power paths, power width, and routing roles
-- `scripts/` — layout, role, width, and return-path checkers
+- `scripts/` — layout gate (`check_layout.py`: structural + tiered EE placement distances, HF-before-bulk bypass ordering, `RoutingRole` parity, `.kicad_pro` DRC rule-integrity & silkscreen checks, 4+ layer critical-net reference planes/0-via checks, and signed waivers), role resolver, width consistency, return-path, and unit test scripts
